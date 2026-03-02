@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "name": "John Doe",
+        "email": "john.doe@example.com",
+        "address": "123 Maple Street, Springfield",
+        "phone": "555-0123"
+    },
+    {
+        "id": 2,
+        "name": "Jane Smith",
+        "email": "jane.smith@example.com",
+        "address": "456 Oak Avenue, Metropolis",
+        "phone": "555-0456"
+    },
+    {
+        "id": 3,
+        "name": "Bob Wilson",
+        "email": "bob.wilson@example.com",
+        "address": "789 Pine Road, Riverdale",
+        "phone": "555-0789"
+    },
+    {
+        "id": 4,
+        "name": "kyle",
+        "email": "kyle@test.com",
+        "address": "kdfskdjfaiji",
+        "phone": "23843583"
+    },
+    {
+        "id": 5,
+        "name": "John Doe",
+        "email": "user@example.com",
+        "address": "123 Main St",
+        "phone": "123-456-7890"
+    },
+    {
+        "id": 6,
+        "name": "John Doe",
+        "email": "user@example.com",
+        "address": "123 Main St",
+        "phone": "123-456-7890"
+    },
+    {
+        "id": 7,
+        "name": "Awanda",
+        "email": "Awand795@gmail.com",
+        "address": "Medan",
+        "phone": "082362851796"
+    },
+    {
+        "id": 8,
+        "name": "Budi",
+        "email": "budi@tes.com",
+        "address": "djsdafjas",
+        "phone": "034830493"
+    },
+    {
+        "id": 9,
+        "name": "Risky Muhammad",
+        "email": "risky.muhammad@example.com",
+        "address": "1234 Test Ave, Jakarta, Indonesia",
+        "phone": "+62-21-5550123"
+    },
+    {
+        "id": 10,
+        "name": "Alice Doe",
+        "email": "alice.doe@example.com",
+        "address": "123 Maple St",
+        "phone": "555-1234"
+    }
+]
